@@ -1,9 +1,9 @@
 name: salat_times
 description: "A salat timing app."
-version: 2.1.2+2
+version: 2.1.3+3
 
 environment:
-  sdk: ^3.13.0
+  sdk: ^3.13.2
 
 dependencies:
   animated_text_kit: ^4.3.0
@@ -16,7 +16,7 @@ dependencies:
   path: ^1.9.1
   pretty_dio_logger: ^1.4.0
   sqflite: ^2.4.3
-  wakelock_plus: ^1.7.0
+  wakelock_plus: ^1.8.0
 
 dev_dependencies:
   flutter_lints: ^6.0.0
